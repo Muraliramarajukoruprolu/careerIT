@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>About MERN</title>
+    <style>
+        :root {
+            --bg: #f7fbff;
+            --card: #fff;
+            --muted: #6b7280;
+            --accent: #1f6feb
+        }
+
+        body {
+            font-family: Inter, Segoe UI, Helvetica, Arial, sans-serif;
+            margin: 28px;
+            background: var(--bg);
+            color: #0f172a
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto
+        }
+
+        header {
+            display: flex;
+            align-items: baseline;
+            gap: 12px
+        }
+
+        h1 {
+            margin: 0;
+            color: var(--accent);
+            font-size: 30px
+        }
+
+        .tag {
+            color: var(--muted);
+            font-size: 14px
+        }
+
+        .card {
+            background: var(--card);
+            padding: 18px;
+            border-radius: 10px;
+            box-shadow: 0 8px 24px rgba(2, 6, 23, 0.06);
+            margin-top: 18px
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            gap: 18px
+        }
+
+        h2 {
+            margin: 12px 0 8px;
+            font-size: 18px
+        }
+
+        p {
+            line-height: 1.6;
+            margin: 0 0 10px
+        }
+
+        ul {
+            margin: 8px 0 12px;
+            padding-left: 20px
+        }
+
+        pre.code {
+            background: #0b1220;
+            color: #e6eef8;
+            padding: 12px;
+            border-radius: 8px;
+            overflow: auto;
+            font-size: 13px
+        }
+
+        .stack-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px
+        }
+
+        .stack-item {
+            padding: 10px;
+            border-radius: 8px;
+            background: #f1f7ff;
+            border: 1px solid rgba(31, 111, 235, 0.06)
+        }
+
+        footer {
+            margin-top: 16px;
+            color: var(--muted);
+            font-size: 13px
+        }
+
+        @media (max-width:820px) {
+            .grid {
+                grid-template-columns: 1fr
+            }
+
+            h1 {
+                font-size: 22px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>About the MERN Stack</h1>
+            <div class="tag">MongoDB · Express · React · Node</div>
+        </header>
+
+        <div class="card">
+            <div class="grid">
+                <main>
+                    <h2>What is MERN?</h2>
+                    <p>The MERN stack is a popular full-stack JavaScript solution for building modern web applications.
+                        It uses <strong>MongoDB</strong> for the database, <strong>Express</strong> as the web
+                        framework, <strong>React</strong> for the frontend, and <strong>Node.js</strong> as the runtime
+                        environment.</p>
+
+                    <h2>Why choose MERN?</h2>
+                    <ul>
+                        <li>Single-language development (JavaScript) across client and server.</li>
+                        <li>Large ecosystem and active community support.</li>
+                        <li>Scales well for modern web applications and SPAs.</li>
+                        <li>Flexible schema with MongoDB's document model.</li>
+                    </ul>
+
+                    <h2>Minimal Server Example (Express)</h2>
+                    <pre class="code">const express = require('express')
+const app = express()
+app.get('/', (req, res) => res.send('Hello from Express'))
+app.listen(3000)</pre>
+
+                    <h2>Minimal Client Example (React)</h2>
+                    <pre class="code">function App(){
+	return (
+		<div>
+			<h1>Hello MERN</h1>
+		</div>
+	)
+}</pre>
+                </main>
+
+                <aside>
+                    <h2>Core Components</h2>
+                    <div class="stack-list">
+                        <div class="stack-item"><strong>MongoDB</strong> — document-based NoSQL database.</div>
+                        <div class="stack-item"><strong>Express</strong> — minimal web framework for Node.js.</div>
+                        <div class="stack-item"><strong>React</strong> — UI library for building interactive interfaces.
+                        </div>
+                        <div class="stack-item"><strong>Node.js</strong> — JavaScript runtime for the server.</div>
+                    </div>
+
+                    <h2>Common Use Cases</h2>
+                    <ul>
+                        <li>Single Page Applications (SPAs)</li>
+                        <li>RESTful APIs with JSON</li>
+                        <li>Real-time apps (with WebSockets)</li>
+                        <li>Prototyping and rapid development</li>
+                    </ul>
+                </aside>
+            </div>
+        </div>
+
+        <footer>This page is static — created using only HTML and CSS.</footer>
+    </div>
+</body>
+
+</html>

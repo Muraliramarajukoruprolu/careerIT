@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>About Java</title>
+    <style>
+        :root {
+            --bg: #fbfdff;
+            --card: #ffffff;
+            --muted: #6b7280;
+            --accent: #0057b8
+        }
+
+        body {
+            font-family: Inter, Segoe UI, Helvetica, Arial, sans-serif;
+            margin: 28px;
+            background: var(--bg);
+            color: #111
+        }
+
+        .wrap {
+            max-width: 900px;
+            margin: 0 auto
+        }
+
+        header {
+            display: flex;
+            align-items: baseline;
+            gap: 16px
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 28px;
+            color: var(--accent)
+        }
+
+        .meta {
+            color: var(--muted);
+            font-size: 14px
+        }
+
+        .card {
+            background: var(--card);
+            padding: 18px;
+            border-radius: 10px;
+            box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+            margin-top: 18px
+        }
+
+        h2 {
+            margin: 12px 0 8px;
+            font-size: 18px
+        }
+
+        p {
+            line-height: 1.5;
+            margin: 0 0 10px
+        }
+
+        ul {
+            margin: 8px 0 12px;
+            padding-left: 20px
+        }
+
+        .columns {
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            gap: 18px;
+            align-items: start
+        }
+
+        pre.code {
+            background: #0b1220;
+            color: #e6eef8;
+            padding: 12px;
+            border-radius: 8px;
+            overflow: auto;
+            font-size: 13px
+        }
+
+        footer {
+            margin-top: 18px;
+            color: var(--muted);
+            font-size: 13px
+        }
+
+        @media (max-width:780px) {
+            .columns {
+                grid-template-columns: 1fr
+            }
+
+            header {
+                flex-direction: column;
+                align-items: flex-start
+            }
+
+            h1 {
+                font-size: 22px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <h1>About Java</h1>
+            <div class="meta">Stable • General-purpose • Class-based</div>
+        </header>
+
+        <div class="card">
+            <div class="columns">
+                <main>
+                    <h2>What is Java?</h2>
+                    <p>Java is a high-level, object-oriented programming language designed to have as few implementation
+                        dependencies as possible. It follows the principle "write once, run anywhere" (WORA) by
+                        compiling code to platform-independent bytecode that runs on the Java Virtual Machine (JVM).</p>
+
+                    <h2>History</h2>
+                    <p>Originally developed by Sun Microsystems and released in 1995, Java has since evolved under
+                        Oracle. It is widely used for server-side applications, Android apps, large systems, and tools.
+                    </p>
+
+                    <h2>Key Features</h2>
+                    <ul>
+                        <li>Platform independence via the JVM</li>
+                        <li>Strong static typing and rich standard library</li>
+                        <li>Automatic memory management (garbage collection)</li>
+                        <li>Robust security and multithreading support</li>
+                    </ul>
+
+                    <h2>Simple Example</h2>
+                    <pre class="code">public class HelloWorld {
+		public static void main(String[] args) {
+				System.out.println("Hello, Java!");
+		}
+}</pre>
+                </main>
+
+                <aside>
+                    <h2>Quick Facts</h2>
+                    <ul>
+                        <li>First released: 1995</li>
+                        <li>Designed by: James Gosling</li>
+                        <li>Latest LTS: Java 21 (as of 2023)</li>
+                        <li>Typing: Static, strong</li>
+                    </ul>
+
+                    <h2>Use Cases</h2>
+                    <ul>
+                        <li>Enterprise backend systems</li>
+                        <li>Android development (via Android SDK)</li>
+                        <li>Scientific and financial applications</li>
+                        <li>Big data ecosystems (Hadoop, Spark)</li>
+                    </ul>
+                </aside>
+            </div>
+        </div>
+
+        <footer>This page is static — only HTML and CSS are used.</footer>
+    </div>
+</body>
+
+</html>
